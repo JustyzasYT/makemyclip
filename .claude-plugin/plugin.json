@@ -1,0 +1,16 @@
+
+{
+  "name": "makemyclip-editor",
+  "description": "MakeMyClip local video editor for Claude Code.",
+  "version": "1.0.0",
+  "author": {
+    "name": "MakeMyClip"
+  },
+  "keywords": [
+    "video",
+    "video-editing",
+    "ffmpeg",
+    "captions",
+    "transcription"
+  ]
+}
